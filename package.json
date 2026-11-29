@@ -19,7 +19,7 @@
     },
     "devDependencies": {
         "@vitejs/plugin-react": "^6.3.0",
-        "autoprefixer": "^10.6.2",
+        "autoprefixer": "^10.7.0",
         "postcss": "^8.5.33",
         "tailwindcss": "^3.4.19",
         "typescript": "^5.9.3",
